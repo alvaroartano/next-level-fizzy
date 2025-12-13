@@ -8,13 +8,17 @@ image: fizzy
 servers:
   web:
     - fizzy.artano.tech # Set your server name here
+    - fizzy.artano.tech # Set your server name here
 
 # How you connect to your server
 ssh:
   user: root # If you use a different username to SSH to your server, specify it here
+  user: root # If you use a different username to SSH to your server, specify it here
 
 # Automatic SSL
 proxy:
+  ssl: true # Set this to false if you *don't* want SSL
+  host: fizzy.artano.tech # Set your server name here to use automatic SSL
   ssl: true # Set this to false if you *don't* want SSL
   host: fizzy.artano.tech # Set your server name here to use automatic SSL
 
@@ -60,4 +64,5 @@ asset_path: /rails/public/assets
 
 # Configure the image builder.
 builder:
+  arch: arm64
   arch: arm64
